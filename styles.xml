@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JavedSmartKhata" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#245B45</item>
+        <item name="colorPrimaryVariant">#17402F</item>
+        <item name="colorSecondary">#D6A84B</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
